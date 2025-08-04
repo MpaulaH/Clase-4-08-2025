@@ -1,0 +1,40 @@
+
+/*Universal*/
+*{
+    color: aquamarine;
+}
+
+/*Por etiqueta y pesa mas su importancia*/ 
+h1{
+    color: rgb(52, 54, 184);
+}
+
+/*por clase y tiene mas peso que el universal, pero no por etiqueta*/
+.miclase{
+    color: brown;
+}
+
+/*Por ID, tiene mas peso que la clase*/
+#miid{
+    color: chartreuse;
+}
+
+/*Por atributo*/
+[titulo]{
+    color: coral;
+}
+
+/*Important (No la vamos a utilizar) */
+[titulo2]{
+    color: darkgoldenrod !important;
+}
+[titulo2]{
+    color: blueviolet;
+}
+
+/*important*/
+/*etiqueta*/
+/*ID*/
+/*Clss - atributo (Se respeta al que esté de ultimo)*/
+/*Universal*/
+/*---------------------------------------------------*/
